@@ -7,8 +7,8 @@ BASE_URL = "https://rickandmortyapi.com/api/character"
 
 def fetch_all_characters() -> Iterable[Dict[str, Any]]:
     """
-    Recupera todos los personajes paginando la API de Rick & Morty.
-    Devuelve un iterable de dicts tal como vienen de la API.
+    Retrieves all characters by paginating the Rick & Morty API.
+    Returns an iterable of dicts as they come from the API.
     """
     url = BASE_URL
     while url:
