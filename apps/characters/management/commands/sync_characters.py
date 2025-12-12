@@ -14,7 +14,7 @@ class Command(BaseCommand):
         buffer = []
         total = 0
 
-        # Importante: evita el costo de savepoints por cada update_or_create
+        
         with transaction.atomic(savepoint=False):
             for item in fetch_all_characters():
                 buffer.append(Character(
